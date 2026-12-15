@@ -1,15 +1,20 @@
--- Schéma initial du TD E-commerce FlightPHP
-PRAGMA foreign_keys = ON;
-
 CREATE TABLE IF NOT EXISTS categorie (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
     nom TEXT NOT NULL
 );
 
 INSERT INTO categorie (nom)
-SELECT 'Men''s' WHERE NOT EXISTS (SELECT 1 FROM categorie WHERE nom = 'Men''s');
+SELECT 'Men''s'
+WHERE NOT EXISTS (
+    SELECT 1 FROM categorie WHERE nom = 'Men''s'
+);
+
 INSERT INTO categorie (nom)
-SELECT 'Women''s' WHERE NOT EXISTS (SELECT 1 FROM categorie WHERE nom = 'Women''s');
+SELECT 'Women''s'
+WHERE NOT EXISTS (
+    SELECT 1 FROM categorie WHERE nom = 'Women''s'
+);
+
 INSERT INTO categorie (nom)
 SELECT 'Kid''s' WHERE NOT EXISTS (SELECT 1 FROM categorie WHERE nom = 'Kid''s');
 
@@ -45,4 +50,3 @@ VALUES
 ('Linen Overalls', 40000, 'Salopette confortable pour enfant.', 5, '', (SELECT id FROM categorie WHERE nom = 'Kid''s')),
 ('Mini Knit Cardigan', 35000, 'Petit cardigan doux pour enfant.', 4, '', (SELECT id FROM categorie WHERE nom = 'Kid''s')),
 ('Pastel Cotton Dress', 45000, 'Robe en coton aux couleurs pastel.', 5, '', (SELECT id FROM categorie WHERE nom = 'Kid''s'));
-

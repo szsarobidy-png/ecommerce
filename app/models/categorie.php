@@ -1,7 +1,10 @@
 <?php
-// app/models/categorie.php : accès à la table categorie
 
 function liste_categories()
 {
-    return Flight::db()->query('SELECT id, nom FROM categorie ORDER BY id')->fetchAll();
+    $db = Flight::db();
+
+    $sql = "SELECT * FROM categorie ORDER BY id";
+
+    return $db->query($sql)->fetchAll();
 }
