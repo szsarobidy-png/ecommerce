@@ -126,9 +126,9 @@
 <div class="thumb">
 <div class="hover-content">
 <ul>
-<li><a href="single-product.html"><i class="fa fa-eye"></i></a></li>
-<li><a href="single-product.html"><i class="fa fa-star"></i></a></li>
-<li><a href="single-product.html"><i class="fa fa-shopping-cart"></i></a></li>
+<li><a href="/produit/1"><i class="fa fa-eye"></i></a></li>
+<li><a href="/produit/1"><i class="fa fa-star"></i></a></li>
+<li><a href="/produit/1"><i class="fa fa-shopping-cart"></i></a></li>
 </ul>
 </div>
 <img alt="" src="/assets/images/men-01.jpg"/>
@@ -149,9 +149,9 @@
 <div class="thumb">
 <div class="hover-content">
 <ul>
-<li><a href="single-product.html"><i class="fa fa-eye"></i></a></li>
-<li><a href="single-product.html"><i class="fa fa-star"></i></a></li>
-<li><a href="single-product.html"><i class="fa fa-shopping-cart"></i></a></li>
+<li><a href="/produit/1"><i class="fa fa-eye"></i></a></li>
+<li><a href="/produit/1"><i class="fa fa-star"></i></a></li>
+<li><a href="/produit/1"><i class="fa fa-shopping-cart"></i></a></li>
 </ul>
 </div>
 <img alt="" src="/assets/images/men-02.jpg"/>
@@ -172,9 +172,9 @@
 <div class="thumb">
 <div class="hover-content">
 <ul>
-<li><a href="single-product.html"><i class="fa fa-eye"></i></a></li>
-<li><a href="single-product.html"><i class="fa fa-star"></i></a></li>
-<li><a href="single-product.html"><i class="fa fa-shopping-cart"></i></a></li>
+<li><a href="/produit/1"><i class="fa fa-eye"></i></a></li>
+<li><a href="/produit/1"><i class="fa fa-star"></i></a></li>
+<li><a href="/produit/1"><i class="fa fa-shopping-cart"></i></a></li>
 </ul>
 </div>
 <img alt="" src="/assets/images/men-03.jpg"/>
@@ -195,9 +195,9 @@
 <div class="thumb">
 <div class="hover-content">
 <ul>
-<li><a href="single-product.html"><i class="fa fa-eye"></i></a></li>
-<li><a href="single-product.html"><i class="fa fa-star"></i></a></li>
-<li><a href="single-product.html"><i class="fa fa-shopping-cart"></i></a></li>
+<li><a href="/produit/1"><i class="fa fa-eye"></i></a></li>
+<li><a href="/produit/1"><i class="fa fa-star"></i></a></li>
+<li><a href="/produit/1"><i class="fa fa-shopping-cart"></i></a></li>
 </ul>
 </div>
 <img alt="" src="/assets/images/men-01.jpg"/>
@@ -241,9 +241,9 @@
 <div class="thumb">
 <div class="hover-content">
 <ul>
-<li><a href="single-product.html"><i class="fa fa-eye"></i></a></li>
-<li><a href="single-product.html"><i class="fa fa-star"></i></a></li>
-<li><a href="single-product.html"><i class="fa fa-shopping-cart"></i></a></li>
+<li><a href="/produit/1"><i class="fa fa-eye"></i></a></li>
+<li><a href="/produit/1"><i class="fa fa-star"></i></a></li>
+<li><a href="/produit/1"><i class="fa fa-shopping-cart"></i></a></li>
 </ul>
 </div>
 <img alt="" src="/assets/images/women-01.jpg"/>
@@ -264,9 +264,9 @@
 <div class="thumb">
 <div class="hover-content">
 <ul>
-<li><a href="single-product.html"><i class="fa fa-eye"></i></a></li>
-<li><a href="single-product.html"><i class="fa fa-star"></i></a></li>
-<li><a href="single-product.html"><i class="fa fa-shopping-cart"></i></a></li>
+<li><a href="/produit/1"><i class="fa fa-eye"></i></a></li>
+<li><a href="/produit/1"><i class="fa fa-star"></i></a></li>
+<li><a href="/produit/1"><i class="fa fa-shopping-cart"></i></a></li>
 </ul>
 </div>
 <img alt="" src="/assets/images/women-02.jpg"/>
@@ -287,9 +287,9 @@
 <div class="thumb">
 <div class="hover-content">
 <ul>
-<li><a href="single-product.html"><i class="fa fa-eye"></i></a></li>
-<li><a href="single-product.html"><i class="fa fa-star"></i></a></li>
-<li><a href="single-product.html"><i class="fa fa-shopping-cart"></i></a></li>
+<li><a href="/produit/1"><i class="fa fa-eye"></i></a></li>
+<li><a href="/produit/1"><i class="fa fa-star"></i></a></li>
+<li><a href="/produit/1"><i class="fa fa-shopping-cart"></i></a></li>
 </ul>
 </div>
 <img alt="" src="/assets/images/women-03.jpg"/>
@@ -310,9 +310,9 @@
 <div class="thumb">
 <div class="hover-content">
 <ul>
-<li><a href="single-product.html"><i class="fa fa-eye"></i></a></li>
-<li><a href="single-product.html"><i class="fa fa-star"></i></a></li>
-<li><a href="single-product.html"><i class="fa fa-shopping-cart"></i></a></li>
+<li><a href="/produit/1"><i class="fa fa-eye"></i></a></li>
+<li><a href="/produit/1"><i class="fa fa-star"></i></a></li>
+<li><a href="/produit/1"><i class="fa fa-shopping-cart"></i></a></li>
 </ul>
 </div>
 <img alt="" src="/assets/images/women-01.jpg"/>
@@ -356,9 +356,9 @@
 <div class="thumb">
 <div class="hover-content">
 <ul>
-<li><a href="single-product.html"><i class="fa fa-eye"></i></a></li>
-<li><a href="single-product.html"><i class="fa fa-star"></i></a></li>
-<li><a href="single-product.html"><i class="fa fa-shopping-cart"></i></a></li>
+<li><a href="/produit/1"><i class="fa fa-eye"></i></a></li>
+<li><a href="/produit/1"><i class="fa fa-star"></i></a></li>
+<li><a href="/produit/1"><i class="fa fa-shopping-cart"></i></a></li>
 </ul>
 </div>
 <img alt="" src="/assets/images/kid-01.jpg"/>
@@ -379,9 +379,9 @@
 <div class="thumb">
 <div class="hover-content">
 <ul>
-<li><a href="single-product.html"><i class="fa fa-eye"></i></a></li>
-<li><a href="single-product.html"><i class="fa fa-star"></i></a></li>
-<li><a href="single-product.html"><i class="fa fa-shopping-cart"></i></a></li>
+<li><a href="/produit/1"><i class="fa fa-eye"></i></a></li>
+<li><a href="/produit/1"><i class="fa fa-star"></i></a></li>
+<li><a href="/produit/1"><i class="fa fa-shopping-cart"></i></a></li>
 </ul>
 </div>
 <img alt="" src="/assets/images/kid-02.jpg"/>
@@ -402,9 +402,9 @@
 <div class="thumb">
 <div class="hover-content">
 <ul>
-<li><a href="single-product.html"><i class="fa fa-eye"></i></a></li>
-<li><a href="single-product.html"><i class="fa fa-star"></i></a></li>
-<li><a href="single-product.html"><i class="fa fa-shopping-cart"></i></a></li>
+<li><a href="/produit/1"><i class="fa fa-eye"></i></a></li>
+<li><a href="/produit/1"><i class="fa fa-star"></i></a></li>
+<li><a href="/produit/1"><i class="fa fa-shopping-cart"></i></a></li>
 </ul>
 </div>
 <img alt="" src="/assets/images/kid-03.jpg"/>
@@ -425,9 +425,9 @@
 <div class="thumb">
 <div class="hover-content">
 <ul>
-<li><a href="single-product.html"><i class="fa fa-eye"></i></a></li>
-<li><a href="single-product.html"><i class="fa fa-star"></i></a></li>
-<li><a href="single-product.html"><i class="fa fa-shopping-cart"></i></a></li>
+<li><a href="/produit/1"><i class="fa fa-eye"></i></a></li>
+<li><a href="/produit/1"><i class="fa fa-star"></i></a></li>
+<li><a href="/produit/1"><i class="fa fa-shopping-cart"></i></a></li>
 </ul>
 </div>
 <img alt="" src="/assets/images/kid-01.jpg"/>
@@ -464,7 +464,7 @@
 <p>There are 5 pages included in this HexaShop Template and we are providing it to you for absolutely free of charge at our TemplateMo website. There are web development costs for us.</p>
 <p>If this template is beneficial for your website or business, please kindly <a href="https://paypal.me/templatemo" rel="nofollow" target="_blank">support us</a> a little via PayPal. Please also tell your friends about our great website. Thank you.</p>
 <div class="main-border-button">
-<a href="products.html">Discover More</a>
+<a href="/categorie/1">Discover More</a>
 </div>
 </div>
 </div>
