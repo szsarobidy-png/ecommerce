@@ -14,7 +14,7 @@
 | Date du TD                                              | 15/12/2026                                      |
 | Dépôt Git (URL)                                         | https://github.com/szsarobidy-png/ecommerce.git |
 | Branche rendue                                          | `main`                                          |
-| Dernier commit rendu (hash)                             | 6d0d4ab                                         |
+| Dernier commit rendu (hash)                             | 9a9a0d1                                         |
 | Lien vers le dépôt public ou accès donné à l'enseignant | https://github.com/szsarobidy-png/ecommerce     |
 
 ### Membres du groupe
