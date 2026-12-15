@@ -8,14 +8,14 @@
 
 ## 1. Identification
 
-| Champ                                                   | Valeur                                             |
-| ------------------------------------------------------- | -------------------------------------------------- |
-| Promotion / groupe                                      | P19/ A                                             |
-| Date du TD                                              | 15/12/2026                                         |
-| Dépôt Git (URL)                                         | https://...                                        |
-| Branche rendue                                          | `main`                                             |
-| Dernier commit rendu (hash)                             |                                                    |
-| Lien vers le dépôt public ou accès donné à l'enseignant | https://github.com/szsarobidy-png/ecommerce.git \| |
+| Champ                                                   | Valeur                                          |
+| ------------------------------------------------------- | ----------------------------------------------- |
+| Promotion / groupe                                      | P19/ A                                          |
+| Date du TD                                              | 15/12/2026                                      |
+| Dépôt Git (URL)                                         | https://github.com/szsarobidy-png/ecommerce.git |
+| Branche rendue                                          | `main`                                          |
+| Dernier commit rendu (hash)                             | 6d0d4ab                                         |
+| Lien vers le dépôt public ou accès donné à l'enseignant | https://github.com/szsarobidy-png/ecommerce     |
 
 ### Membres du groupe
 
@@ -34,12 +34,12 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 
 | Étape | Tâche                                                             | Responsable principal | Aide apportée par | Statut | Commits (hash courts) |
 | ----- | ----------------------------------------------------------------- | --------------------- | ----------------- | ------ | --------------------- |
-| 0     | Installation FlightPHP, layout, header, footer, chemins `/assets` |                       |                   |        |                       |
-| 1     | Table `categorie`, menu issu de la base                           |                       |                   |        |                       |
-| 2     | Table `produit`, liste des produits d'une catégorie               |                       |                   |        |                       |
-| 3     | Fiche produit                                                     |                       |                   |        |                       |
-| 4     | Backoffice : ajout et liste                                       |                       |                   |        |                       |
-| 5     | Backoffice : modification                                         |                       |                   |        |                       |
+| 0     | Installation FlightPHP, layout, header, footer, chemins `/assets` | Stephanie             | Sarobidy          | Fait   | 3dc76d2               |
+| 1     | Table `categorie`, menu issu de la base                           | Stephanie             | Sarobidy          | Fait   | 5a3c7b2               |
+| 2     | Table `produit`, liste des produits d'une catégorie               | Stephanie             |                   | Fait   | 434e98f               |
+| 3     | Fiche produit                                                     | Sarobidy              |                   | Fait   | a652d30               |
+| 4     | Backoffice : ajout et liste                                       | Sarobidy              |                   | Fait   | a652d30               |
+| 5     | Backoffice : modification                                         | Sarobidy              |                   |        | a652d30               |
 | 6     | Backoffice : suppression, photos multiples                        |                       |                   |        |                       |
 | 7     | CRUD catégorie, validations                                       |                       |                   |        |                       |
 
