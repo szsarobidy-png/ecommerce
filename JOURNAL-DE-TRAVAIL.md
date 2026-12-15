@@ -8,14 +8,14 @@
 
 ## 1. Identification
 
-| Champ                                                   | Valeur                                          |
-| ------------------------------------------------------- | ----------------------------------------------- |
-| Promotion / groupe                                      | P19/ A                                          |
-| Date du TD                                              | 15/12/2026                                      |
-| Dépôt Git (URL)                                         | https://...                                     |
-| Branche rendue                                          | `main`                                          |
-| Dernier commit rendu (hash)                             |                                                 |
-| Lien vers le dépôt public ou accès donné à l'enseignant | https://github.com/szsarobidy-png/ecommerce.git |
+| Champ                                                   | Valeur                                             |
+| ------------------------------------------------------- | -------------------------------------------------- |
+| Promotion / groupe                                      | P19/ A                                             |
+| Date du TD                                              | 15/12/2026                                         |
+| Dépôt Git (URL)                                         | https://...                                        |
+| Branche rendue                                          | `main`                                             |
+| Dernier commit rendu (hash)                             |                                                    |
+| Lien vers le dépôt public ou accès donné à l'enseignant | https://github.com/szsarobidy-png/ecommerce.git \| |
 
 ### Membres du groupe
 
@@ -32,16 +32,29 @@
 
 Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `en cours`, `terminé`, `non fait`.
 
-| Étape | Tâche | Responsable principal | Aide apportée par | Statut | Commits (hash courts) |
-|---|---|---|---|---|---|
-| 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` | | | | |
-| 1 | Table `categorie`, menu issu de la base | | | | |
-| 2 | Table `produit`, liste des produits d'une catégorie | | | | |
-| 3 | Fiche produit | | | | |
-| 4 | Backoffice : ajout et liste | | | | |
-| 5 | Backoffice : modification | | | | |
-| 6 | Backoffice : suppression, photos multiples | | | | |
-| 7 | CRUD catégorie, validations | | | | |
+<<<<<<< HEAD
+| Étape | Tâche                                                             | Responsable principal | Aide apportée par | Statut  | Commits (hash courts) |
+| ----- | ----------------------------------------------------------------- | --------------------- | ----------------- | ------- | --------------------- |
+| 0     | Installation FlightPHP, layout, header, footer, chemins `/assets` | Sarobidy              | Stephanie         | terminé | 3dc76d2               |
+| 1     | Table `categorie`, menu issu de la base                           | Stephanie             |                   |         |                       |
+| 2     | Table `produit`, liste des produits d'une catégorie               |                       |                   |         |                       |
+| 3     | Fiche produit                                                     |                       |                   |         |                       |
+| 4     | Backoffice : ajout et liste                                       |                       |                   |         |                       |
+| 5     | Backoffice : modification                                         |                       |                   |         |                       |
+| 6     | Backoffice : suppression, photos multiples                        |                       |                   |         |                       |
+| 7     | CRUD catégorie, validations                                       |                       |                   |         |                       |
+=======
+| Étape | Tâche                                                             | Responsable principal | Aide apportée par | Statut | Commits (hash courts) |
+| ----- | ----------------------------------------------------------------- | --------------------- | ----------------- | ------ | --------------------- |
+| 0     | Installation FlightPHP, layout, header, footer, chemins `/assets` |                       |                   |        |                       |
+| 1     | Table `categorie`, menu issu de la base                           |                       |                   |        |                       |
+| 2     | Table `produit`, liste des produits d'une catégorie               |                       |                   |        |                       |
+| 3     | Fiche produit                                                     |                       |                   |        |                       |
+| 4     | Backoffice : ajout et liste                                       |                       |                   |        |                       |
+| 5     | Backoffice : modification                                         |                       |                   |        |                       |
+| 6     | Backoffice : suppression, photos multiples                        |                       |                   |        |                       |
+| 7     | CRUD catégorie, validations                                       |                       |                   |        |                       |
+>>>>>>> adf9d8d56655484585a511cb1b6496d351e163b0
 
 ---
 
