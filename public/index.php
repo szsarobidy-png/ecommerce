@@ -21,9 +21,22 @@ Flight::route('/categorie/@id', function ($id) {
     page('produits', ['titre' => 'Produits']);
 });
 
-// Étape 3 : fiche produit (page vide pour l'instant)
+// Étape 3 : interface de la fiche produit (sans lecture de la table produit pour le moment)
 Flight::route('/produit/@id', function ($id) {
     page('fiche', ['titre' => 'Fiche produit']);
+});
+
+// Étapes 4 et 5 : interfaces du backoffice (formulaires non connectés à la base)
+Flight::route('/admin/produits', function () {
+    page('admin/produits', ['titre' => 'Gestion des produits']);
+});
+
+Flight::route('/admin/produit/ajouter', function () {
+    page('admin/produit_form', ['titre' => 'Ajouter un produit', 'mode' => 'ajout']);
+});
+
+Flight::route('/admin/produit/modifier/@id', function ($id) {
+    page('admin/produit_form', ['titre' => 'Modifier un produit', 'mode' => 'edition']);
 });
 
 Flight::start();

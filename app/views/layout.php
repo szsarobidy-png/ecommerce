@@ -13,6 +13,7 @@
 <link href="/assets/css/templatemo-hexashop.css" rel="stylesheet"/>
 <link href="/assets/css/owl-carousel.css" rel="stylesheet"/>
 <link href="/assets/css/lightbox.css" rel="stylesheet"/>
+<link href="/assets/css/admin.css" rel="stylesheet"/>
 <!--
 
 TemplateMo 571 Hexashop

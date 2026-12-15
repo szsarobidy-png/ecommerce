@@ -33,7 +33,7 @@
 <li><a href="https://templatemo.com/page/4" rel="nofollow" target="_blank">Template Page 4</a></li>
 </ul>
 </li>
-<li class="scroll-to-section"><a href="#explore">Explore</a></li>
+<li><a href="/admin/produits">Administration</a></li>
 </ul>
 <a class="menu-trigger">
 <span>Menu</span>
