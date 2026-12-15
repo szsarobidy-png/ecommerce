@@ -8,14 +8,14 @@
 
 ## 1. Identification
 
-| Champ                                                   | Valeur                                          |
-| ------------------------------------------------------- | ----------------------------------------------- |
-| Promotion / groupe                                      | P19/ A                                          |
-| Date du TD                                              | 15/12/2026                                      |
-| Dépôt Git (URL)                                         | https://...                                     |
-| Branche rendue                                          | `main`                                          |
-| Dernier commit rendu (hash)                             |                                                 |
-| Lien vers le dépôt public ou accès donné à l'enseignant | https://github.com/szsarobidy-png/ecommerce.git |
+| Champ                                                   | Valeur                                             |
+| ------------------------------------------------------- | -------------------------------------------------- |
+| Promotion / groupe                                      | P19/ A                                             |
+| Date du TD                                              | 15/12/2026                                         |
+| Dépôt Git (URL)                                         | https://...                                        |
+| Branche rendue                                          | `main`                                             |
+| Dernier commit rendu (hash)                             |                                                    |
+| Lien vers le dépôt public ou accès donné à l'enseignant | https://github.com/szsarobidy-png/ecommerce.git \| |
 
 ### Membres du groupe
 

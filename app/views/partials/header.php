@@ -5,23 +5,23 @@
 <div class="col-12">
 <nav class="main-nav">
 <!-- ***** Logo Start ***** -->
-<a class="logo" href="index.html">
+<a class="logo" href="/">
 <img src="/assets/images/logo.png"/>
 </a>
 <!-- ***** Logo End ***** -->
 <!-- ***** Menu Start ***** -->
 <ul class="nav">
-<li class="scroll-to-section"><a class="active" href="#top">Home</a></li>
-<li class="scroll-to-section"><a href="#men">Men's</a></li>
-<li class="scroll-to-section"><a href="#women">Women's</a></li>
-<li class="scroll-to-section"><a href="#kids">Kid's</a></li>
+<li class="scroll-to-section"><a class="active" href="/">Home</a></li>
+<?php foreach (($categories ?? []) as $cat): ?>
+<li><a href="/categorie/<?= (int) $cat['id'] ?>"><?= htmlspecialchars($cat['nom'], ENT_QUOTES, 'UTF-8') ?></a></li>
+<?php endforeach; ?>
 <li class="submenu">
 <a href="javascript:;">Pages</a>
 <ul>
-<li><a href="about.html">About Us</a></li>
-<li><a href="products.html">Products</a></li>
-<li><a href="single-product.html">Single Product</a></li>
-<li><a href="contact.html">Contact Us</a></li>
+<li><a href="#">About Us</a></li>
+<li><a href="/categorie/1">Products</a></li>
+<li><a href="/produit/1">Single Product</a></li>
+<li><a href="#">Contact Us</a></li>
 </ul>
 </li>
 <li class="submenu">
